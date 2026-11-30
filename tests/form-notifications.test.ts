@@ -20,7 +20,8 @@ describe("private owner notifications", () => {
           const body = JSON.parse(String(init?.body));
           expect(body.from).toBe("Tsai Orthodontics <forms@send.tsaiorthodontics.ca>");
           expect(body.to).toEqual(["admin@tsaiorthodontics.ca"]);
-          expect(Object.keys(body).sort()).toEqual(["from", "subject", "text", "to"]);
+          expect(Object.keys(body).sort()).toEqual(["from", "headers", "subject", "text", "to"]);
+          expect(body.headers).toEqual({ "X-Entity-Ref-ID": `${type}-synthetic-reference` });
           expect(body.text).toContain("synthetic-reference");
           expect(new Headers(init?.headers).get("Idempotency-Key")).toBe(
             `website-form/${type}/synthetic-reference`,
@@ -114,6 +115,17 @@ describe("submitted clinic email details", () => {
     expect(rendered.text).toContain("<script>alert('test')</script> & questions");
     expect(rendered.reply_to).toBe("synthetic@example.invalid");
     expect("html" in rendered).toBe(false);
+    expect(rendered.subject).toBe(
+      "Website form received: Consultation request — Synthetic Patient (#syntheti)",
+    );
+  });
+
+  it("gives each submission a distinct subject so Gmail does not thread them", () => {
+    const a = renderFormNotification("consultation", "12bc4c87-d8ec", { name: "Mikala" });
+    const b = renderFormNotification("consultation", "2ee9ecd6-b832", { name: "Mikala" });
+    expect(a.subject).not.toBe(b.subject);
+    const injected = renderFormNotification("consultation", "abc", { name: "Evil\r\nBcc: x@y" });
+    expect(injected.subject).not.toMatch(/[\r\n]/);
   });
 
   it("includes intake name, cell phone, and submitted intake answers only", () => {

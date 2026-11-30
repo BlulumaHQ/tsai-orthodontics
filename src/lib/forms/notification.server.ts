@@ -117,8 +117,24 @@ export function renderFormNotification(
     typeof candidate === "string" && !/[\r\n]/.test(candidate)
       ? z.string().trim().email().max(255).safeParse(candidate)
       : null;
+  // Unique subject per submission so Gmail never groups different requests into one thread.
+  const rawName =
+    type === "consultation"
+      ? values.name
+      : type === "patient-intake"
+        ? [values.firstName, values.lastName].filter((v) => typeof v === "string").join(" ")
+        : values.patientName;
+  const who =
+    typeof rawName === "string"
+      ? rawName
+          .replace(/[\r\n\t]+/g, " ")
+          .replace(/\s+/g, " ")
+          .trim()
+          .slice(0, 60)
+      : "";
+  const shortRef = reference.replace(/[^a-zA-Z0-9-]/g, "").slice(0, 8);
   return {
-    subject: `Website form received: ${labels[type]}`,
+    subject: `Website form received: ${labels[type]}${who ? ` — ${who}` : ""}${shortRef ? ` (#${shortRef})` : ""}`,
     // Resend text MIME body: user input is literal text, never interpreted as HTML or headers.
     text: `${labels[type]}\nReference: ${reference}\n\n${answers.join("\n\n")}`,
     ...(replyTo?.success ? { reply_to: replyTo.data } : {}),
@@ -147,6 +163,8 @@ export async function sendFormNotification(
         from: "Tsai Orthodontics <forms@send.tsaiorthodontics.ca>",
         to: ["admin@tsaiorthodontics.ca"],
         ...renderFormNotification(type, reference, values),
+        // Unique per submission: prevents Gmail from threading separate requests together.
+        headers: { "X-Entity-Ref-ID": `${type}-${reference}` },
       }),
     });
     if (!response.ok) {
