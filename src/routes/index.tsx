@@ -26,13 +26,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Book a free initial consultation with Dr. Andrew Tsai, a specialist orthodontist on Main Street in Vancouver offering braces and Invisalign for kids and adults.",
+          "Book a free consultation with Dr. Andrew Tsai, a specialist orthodontist on Main Street, Vancouver, offering braces and Invisalign for kids and adults.",
       },
       { property: "og:title", content: "Tsai Orthodontics — Specialist Care, Made Personal" },
       {
         property: "og:description",
         content:
-          "Book a free initial consultation with Dr. Andrew Tsai, a specialist orthodontist on Main Street in Vancouver offering braces and Invisalign for kids and adults.",
+          "Book a free consultation with Dr. Andrew Tsai, a specialist orthodontist on Main Street, Vancouver, offering braces and Invisalign for kids and adults.",
       },
       { property: "og:type", content: "website" },
     ], matchLang(match), ZH_META["/"]),
@@ -48,7 +48,7 @@ function HomePage() {
     {
       src: "/images/home/orthodontist-vancouver-tsai-orthodontics.webp",
       alt: t("Dr. Andrew Tsai at Tsai Orthodontics reception", "Dr. Andrew Tsai 於 Tsai Orthodontics 診所前台"),
-      eyebrow: t("Specialist Orthodontics · Vancouver", "齒顎矯正專科 · 溫哥華"),
+      eyebrow: t("Specialist Orthodontist in Vancouver", "溫哥華齒顎矯正專科醫生"),
       title: t(
         <>
           Your smile,
@@ -200,11 +200,13 @@ function HomePage() {
           key={activeHeroSlide.src}
           className="relative z-20 h-full flex flex-col pt-28 lg:pt-32 pb-20 lg:pb-20 xl:pb-28 px-6 lg:px-12 justify-end items-center text-center"
         >
-          <div className="text-primary/90 text-[11px] uppercase tracking-[0.3em] mb-4 lg:mb-6">
-            {activeHeroSlide.eyebrow}
-          </div>
-          <h1 className="font-display text-[44px] sm:text-6xl md:text-7xl lg:text-[5.5rem] xl:text-8xl text-white leading-[0.95] text-balance max-w-5xl">
-            {activeHeroSlide.title}
+          <h1 className="flex flex-col items-center">
+            <span className="block text-primary/90 text-[11px] uppercase tracking-[0.3em] mb-4 lg:mb-6 font-sans font-normal">
+              {activeHeroSlide.eyebrow}
+            </span>
+            <span className="block font-display text-[44px] sm:text-6xl md:text-7xl lg:text-[5.5rem] xl:text-8xl text-white leading-[0.95] text-balance max-w-5xl">
+              {activeHeroSlide.title}
+            </span>
           </h1>
           <p className="mt-6 lg:mt-8 text-white/85 text-base lg:text-lg leading-relaxed max-w-xl">
             {activeHeroSlide.tagline}
