@@ -713,11 +713,36 @@ export const SERVICES: Service[] = (
         en: "Curious whether MARPE is right for you?",
         zh: "想知道 MARPE 是否適合你？",
       },
-      faqs: [],
+      faqs: [
+        {
+          q: "Is MARPE jaw surgery?",
+          qZh: "MARPE 是顎骨手術嗎？",
+          a: "No. At Tsai Orthodontics in Vancouver, MARPE is a brief in-office procedure: small titanium screws (TADs) are placed under local anesthetic to anchor an expander to the palate. The screws are removed easily once treatment is complete.",
+          aZh: "不是。在溫哥華的 Tsai Orthodontics，MARPE 是在診間進行、時間短暫的處置：在局部麻醉下裝上小型鈦合金骨釘（TADs），把擴張器固定在上顎。療程結束後，骨釘可以輕鬆取下。",
+        },
+        {
+          q: "Who is a good candidate for MARPE in Vancouver?",
+          qZh: "在溫哥華，誰適合做 MARPE？",
+          a: "Older teens and adults with a narrow upper jaw or crossbite may be candidates for MARPE at Tsai Orthodontics. It is also considered when crowding would otherwise need extractions or jaw surgery. A clinical exam with 3D imaging is the only way to know.",
+          aZh: "上顎狹窄或有錯咬的青少年後期與成人，可能適合在 Tsai Orthodontics 做 MARPE；當擁擠問題否則需要拔牙或顎骨手術時，也會考慮 MARPE。唯一確認的方法，是搭配 3D 影像的臨床檢查。",
+        },
+        {
+          q: "How long does MARPE expansion take?",
+          qZh: "MARPE 擴張需要多久？",
+          a: "With MARPE at Tsai Orthodontics, you turn the expander a small set amount each day at home over a few weeks. Once the target width is reached, the expander stays in place for several months while new bone sets the result, then braces or aligners finish the treatment.",
+          aZh: "在 Tsai Orthodontics 做 MARPE，你會在家中每天以固定的小幅度旋轉擴張器，持續數週。達到目標寬度後，擴張器會再留數個月，讓新的骨頭把結果穩固下來，之後再以矯正器或隱形牙套完成療程。",
+        },
+        {
+          q: "Does MARPE hurt?",
+          qZh: "MARPE 會痛嗎？",
+          a: "Most MARPE patients at Tsai Orthodontics describe pressure and a few days of adjustment rather than pain. Placing the TADs is done under local anesthetic, and over-the-counter relief is usually enough.",
+          aZh: "在 Tsai Orthodontics 做 MARPE 的大多數病患，形容的是壓迫感與幾天的適應期，而不是疼痛。裝設 TADs 時會使用局部麻醉，之後通常用市售止痛藥就足夠。",
+        },
+      ],
       related: ["airway-friendly-orthodontics", "phase-i-treatment", "adults"],
       metaTitle: "MARPE / TADs Palatal Expansion — Tsai Orthodontics Vancouver",
       metaDescription:
-        "MARPE and TADs in Vancouver for selected orthodontic expansion cases requiring careful specialist evaluation.",
+        "MARPE in Vancouver: non-surgical palatal expansion with TADs for teens and adults with a narrow upper jaw, by specialist orthodontist Dr. Andrew Tsai.",
     },
     {
       slug: "retainers",

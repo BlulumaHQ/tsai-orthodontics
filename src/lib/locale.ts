@@ -132,7 +132,7 @@ export const ZH_SERVICE_META: Record<string, ZhMeta> = {
   },
   marpe: {
     title: "MARPE 上顎骨擴張｜溫哥華矯正專科 Tsai Orthodontics",
-    description: "溫哥華 MARPE 骨釘輔助上顎擴張與 TADs 骨釘矯正，由齒顎矯正專科醫生 Dr. Andrew Tsai 執行。",
+    description: "溫哥華 MARPE 免手術上顎擴張：以 TADs 骨釘輔助，適合上顎狹窄的青少年與成人，由齒顎矯正專科醫生 Dr. Andrew Tsai 評估與執行。",
   },
   retainers: {
     title: "矯正維持器 Retainers｜溫哥華矯正專科 Tsai Orthodontics",
