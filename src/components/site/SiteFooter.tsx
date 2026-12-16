@@ -11,9 +11,9 @@ export function SiteFooter() {
           {/* Column 1 — brand */}
           <div className="col-span-2 md:col-span-1">
             <img
-              src="/images/logos/tsai-logo-footer-v2.svg"
+              src="/images/logos/tsai-logo-header-orange.svg"
               alt={SITE.name}
-              className="h-32 md:h-40 w-auto mb-4 md:mb-6"
+              className="w-full max-w-[280px] h-auto mb-6 md:mb-8"
             />
             <p className="text-white/60 text-sm leading-relaxed">
               <span className="block font-serif text-white/90 text-base italic mb-2">

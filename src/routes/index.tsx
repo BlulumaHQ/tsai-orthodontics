@@ -94,18 +94,20 @@ function HomePage() {
     },
     {
       src: "/images/home/tsai-orthodontics-main-street-vancouver-storefront.webp",
+      // Near-square photo for the square mobile frame, so the full "TSAI ORTHODONTICS" sign fits.
+      mobileSrc: "/images/clinic/tsai-orthodontics-storefront-main-street-vancouver.webp",
       alt: t("Tsai Orthodontics storefront and orange sign at 3431 Main Street, Vancouver", "Tsai Orthodontics 位於溫哥華 3431 Main Street 的診所外觀與橘色招牌"),
       eyebrow: t("Visit us on Main Street", "歡迎來 Main Street 找我們"),
       title: t(
         <>
-          Look for
+          Your new smile
           <br />
-          <span className="italic font-normal">the orange sign.</span>
+          <span className="italic font-normal">starts here.</span>
         </>,
         <>
-          認明
+          你的新笑容，
           <br />
-          <span className="italic font-normal">橘色招牌。</span>
+          <span className="italic font-normal">從這裡開始。</span>
         </>,
       ),
       tagline: t(
@@ -174,19 +176,21 @@ function HomePage() {
   return (
     <>
       {/* HERO */}
-      <section className="relative isolate h-[100svh] min-h-[640px] w-full overflow-hidden bg-foreground">
-        <div className="absolute inset-0 z-0">
+      <section className="relative isolate lg:h-[100svh] lg:min-h-[640px] w-full overflow-hidden bg-foreground max-lg:pt-[100px]">
+        <div className="max-lg:relative max-lg:aspect-square max-lg:max-h-[75svh] max-lg:mx-auto lg:absolute lg:inset-0 z-0">
           {HERO_SLIDES.map((s, i) => {
             const isRight = s.objectPosition === "right";
             const isTop = s.objectPosition === "top";
             const isStorefront = s.objectPosition === "storefront";
+            // Phones and portrait tablets show each photo in a square frame so people and the sign stay whole.
             const positionClass = isStorefront
-              ? "max-md:[object-position:3%_center] md:[object-position:50%_0%]"
+              ? "max-lg:[object-position:25%_center] lg:[object-position:20%_0%]"
               : isRight
-              ? "max-md:scale-[1.5] max-md:[object-position:65%_78%] md:[object-position:right]"
+              ? "max-lg:[object-position:70%_40%] lg:[object-position:right]"
               : isTop
-                ? "max-md:[object-position:78%_center] md:[object-position:50%_40%]"
+                ? "max-lg:[object-position:66%_30%] lg:[object-position:50%_40%]"
                 : "[object-position:center]";
+            const mobileSrc = (s as { mobileSrc?: string }).mobileSrc;
             const video = (s as { video?: string }).video;
             const mediaClass = `absolute inset-0 h-full w-full object-cover ${positionClass}`;
             return (
@@ -194,14 +198,17 @@ function HomePage() {
                 key={s.src}
                 className={`absolute inset-0 transition-opacity duration-[1600ms] ease-in-out ${i === slide ? "opacity-100" : "opacity-0"}`}
               >
-              <img
-                src={s.src}
-                alt={String(s.alt)}
-                className={mediaClass}
-                width={1920}
-                height={1080}
-                loading={i === 0 ? "eager" : "lazy"}
-              />
+              <picture>
+                {mobileSrc ? <source media="(max-width: 1023px)" srcSet={mobileSrc} /> : null}
+                <img
+                  src={s.src}
+                  alt={String(s.alt)}
+                  className={mediaClass}
+                  width={1920}
+                  height={1080}
+                  loading={i === 0 ? "eager" : "lazy"}
+                />
+              </picture>
                 {isStorefront ? (
                   <div className="absolute inset-x-0 bottom-0 h-[68%] bg-gradient-to-t from-foreground/75 via-foreground/45 to-transparent" />
                 ) : null}
@@ -221,14 +228,15 @@ function HomePage() {
               </div>
             );
           })}
-          <div className="absolute inset-0 z-10 bg-gradient-to-b from-foreground/40 via-foreground/20 to-foreground/60" />
+          <div className="absolute inset-0 z-10 max-lg:hidden bg-gradient-to-b from-foreground/40 via-foreground/20 to-foreground/60" />
+          <div className="absolute inset-x-0 bottom-0 h-1/3 z-10 lg:hidden bg-gradient-to-t from-foreground to-transparent" />
 
 
         </div>
 
         <div
           key={activeHeroSlide.src}
-          className="relative z-20 h-full flex flex-col pt-28 lg:pt-32 pb-20 lg:pb-20 xl:pb-28 px-6 lg:px-12 justify-end items-center text-center"
+          className="relative z-20 lg:h-full flex flex-col max-lg:-mt-10 max-lg:min-h-[530px] max-lg:justify-start max-lg:pb-28 lg:pt-32 lg:pb-20 xl:pb-28 px-6 lg:px-12 lg:justify-end items-center text-center"
         >
           <h1 className="flex flex-col items-center">
             <span className="block text-primary/90 text-[11px] uppercase tracking-[0.3em] mb-4 lg:mb-6 font-sans font-normal">
@@ -562,7 +570,7 @@ function HomePage() {
             photo="/images/clinic/tsai-orthodontics-3431-main-street-entrance.webp"
             alt="Entrance of Tsai Orthodontics at 3431 Main Street, Vancouver, with the orange sign"
             mapHeight={450}
-            position="8% center"
+            ratio="1521 / 853"
           />
         </div>
       </section>

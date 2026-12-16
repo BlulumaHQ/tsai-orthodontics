@@ -112,6 +112,7 @@ function ContactPage() {
             photo="/images/clinic/tsai-orthodontics-storefront-main-street-vancouver.webp"
             alt="Tsai Orthodontics storefront with the orange sign at 3431 Main Street, Vancouver"
             mapHeight={500}
+            ratio="1178 / 1086"
           />
         </div>
       </section>
