@@ -24,10 +24,13 @@ export const Route = createFileRoute("/sitemap.xml")({
             images: [
               "/images/home/orthodontist-vancouver-tsai-orthodontics.webp",
               "/images/home/orthodontic-check-up-main-street-vancouver.webp",
+              "/images/home/tsai-orthodontics-main-street-vancouver-storefront.webp",
               "/images/clinic/dr-andrew-and-dr-marjorie-tsai-orthodontists.webp",
               "/images/clinic/orthodontic-treatment-room-vancouver.webp",
               "/images/clinic/orthodontist-patient-consultation-3d-scan.webp",
               "/images/clinic/orthodontic-clinic-hallway-main-street.webp",
+              "/images/clinic/tsai-orthodontics-storefront-main-street-vancouver.webp",
+              "/images/clinic/tsai-orthodontics-3431-main-street-entrance.webp",
             ],
           },
           { path: "/about-the-doctors", changefreq: "monthly", priority: "0.8" },

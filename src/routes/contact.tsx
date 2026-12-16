@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PageHero } from "@/components/site/PageHero";
 import { ConsultationForm } from "@/components/site/ConsultationForm";
 import { SITE } from "@/lib/site-data";
+import { StorefrontMap } from "@/components/site/StorefrontMap";
 import { useT } from "@/lib/i18n";
 import { localizeMeta, matchLang, ZH_META } from "@/lib/locale";
 
@@ -27,9 +28,6 @@ export const Route = createFileRoute("/contact")({
 
 function ContactPage() {
   const { t, lang } = useT();
-  const mapQuery = encodeURIComponent(
-    `${SITE.address.street}, ${SITE.address.city}, ${SITE.address.region} ${SITE.address.postal}`,
-  );
   return (
     <>
       <PageHero
@@ -109,15 +107,11 @@ function ContactPage() {
       </section>
 
       <section className="pb-32 px-6 lg:px-10">
-        <div className="max-w-7xl mx-auto rounded-3xl overflow-hidden border border-foreground/5">
-          <iframe
-            title="Tsai Orthodontics location"
-            src={`https://www.google.com/maps?q=${mapQuery}&output=embed`}
-            width="100%"
-            height="500"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            className="block w-full"
+        <div className="max-w-7xl mx-auto">
+          <StorefrontMap
+            photo="/images/clinic/tsai-orthodontics-storefront-main-street-vancouver.webp"
+            alt="Tsai Orthodontics storefront with the orange sign at 3431 Main Street, Vancouver"
+            mapHeight={500}
           />
         </div>
       </section>

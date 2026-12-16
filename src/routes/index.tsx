@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import drTsai from "@/assets/dr-andrew-tsai.webp.asset.json";
+import { StorefrontMap } from "@/components/site/StorefrontMap";
 import pillarCraftAsset from "@/assets/clinic-operatory.webp.asset.json";
 import pillarCareAsset from "@/assets/clinic-patient-consult.webp.asset.json";
 import pillarClarityAsset from "@/assets/clinic-reception.webp.asset.json";
@@ -91,6 +92,29 @@ function HomePage() {
       align: "center" as const,
       objectPosition: "top",
     },
+    {
+      src: "/images/home/tsai-orthodontics-main-street-vancouver-storefront.webp",
+      alt: t("Tsai Orthodontics storefront and orange sign at 3431 Main Street, Vancouver", "Tsai Orthodontics 位於溫哥華 3431 Main Street 的診所外觀與橘色招牌"),
+      eyebrow: t("Visit us on Main Street", "歡迎來 Main Street 找我們"),
+      title: t(
+        <>
+          Look for
+          <br />
+          <span className="italic font-normal">the orange sign.</span>
+        </>,
+        <>
+          認明
+          <br />
+          <span className="italic font-normal">橘色招牌。</span>
+        </>,
+      ),
+      tagline: t(
+        "Dr. Andrew Tsai and Dr. Marjorie Tsai welcome you at our Main Street practice. Your first consultation is complimentary.",
+        "Dr. Andrew Tsai 與 Dr. Marjorie Tsai 在 Main Street 診所等您。第一次諮詢完全免費。",
+      ),
+      align: "center" as const,
+      objectPosition: "storefront",
+    },
   ];
 
   useEffect(() => {
@@ -155,7 +179,10 @@ function HomePage() {
           {HERO_SLIDES.map((s, i) => {
             const isRight = s.objectPosition === "right";
             const isTop = s.objectPosition === "top";
-            const positionClass = isRight
+            const isStorefront = s.objectPosition === "storefront";
+            const positionClass = isStorefront
+              ? "max-md:[object-position:3%_center] md:[object-position:50%_0%]"
+              : isRight
               ? "max-md:scale-[1.5] max-md:[object-position:65%_78%] md:[object-position:right]"
               : isTop
                 ? "max-md:[object-position:78%_center] md:[object-position:50%_40%]"
@@ -175,6 +202,9 @@ function HomePage() {
                 height={1080}
                 loading={i === 0 ? "eager" : "lazy"}
               />
+                {isStorefront ? (
+                  <div className="absolute inset-x-0 bottom-0 h-[68%] bg-gradient-to-t from-foreground/75 via-foreground/45 to-transparent" />
+                ) : null}
                 {video ? (
                   <video
                     src={video}
@@ -528,17 +558,12 @@ function HomePage() {
           <address className="not-italic font-serif text-2xl md:text-3xl leading-snug mb-8 text-foreground/85">
             {SITE.address.street}, {SITE.address.city}, {SITE.address.region} {SITE.address.postal}
           </address>
-          <div className="rounded-3xl overflow-hidden border border-foreground/5">
-            <iframe
-              title="Tsai Orthodontics location"
-              src={`https://www.google.com/maps?q=${encodeURIComponent(`${SITE.address.street}, ${SITE.address.city}, ${SITE.address.region} ${SITE.address.postal}`)}&output=embed`}
-              width="100%"
-              height="450"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="block w-full"
-            />
-          </div>
+          <StorefrontMap
+            photo="/images/clinic/tsai-orthodontics-3431-main-street-entrance.webp"
+            alt="Entrance of Tsai Orthodontics at 3431 Main Street, Vancouver, with the orange sign"
+            mapHeight={450}
+            position="8% center"
+          />
         </div>
       </section>
     </>

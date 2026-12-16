@@ -42,9 +42,9 @@ export function SiteHeader({ transparent = false }: { transparent?: boolean }) {
             aria-label={SITE.name}
           >
             <img
-              src="/images/logos/tsai-logo-header-new.svg"
+              src="/images/logos/tsai-logo-header-orange.svg"
               alt={SITE.name}
-              className="h-5 lg:h-6 w-auto"
+              className="h-10 lg:h-12 w-auto"
             />
           </Link>
 
@@ -87,7 +87,7 @@ export function SiteHeader({ transparent = false }: { transparent?: boolean }) {
       {open && (
         <div className="fixed inset-0 z-50 bg-background overflow-y-auto">
           <div className="flex items-center justify-between h-16 px-6 border-b border-foreground/5 sticky top-0 bg-background">
-            <img src="/images/logos/tsai-logo-header-new.svg" alt={SITE.name} className="h-8 w-auto" />
+            <img src="/images/logos/tsai-logo-header-orange.svg" alt={SITE.name} className="h-10 w-auto" />
             <div className="flex items-center gap-3">
               <LanguageSwitcher tone="dark" />
               <button
