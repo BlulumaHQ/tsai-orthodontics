@@ -15,6 +15,7 @@ export const consultationSchema = z
     email: z.string().trim().email().max(255),
     phone: z.string().trim().min(7).max(30),
     interest: z.string().trim().max(100),
+    heardAbout: z.string().trim().max(100).optional(),
     message: z.string().trim().min(1).max(1500),
     _hp: z.string().max(200).optional(),
   })

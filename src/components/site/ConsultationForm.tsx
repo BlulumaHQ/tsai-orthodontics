@@ -9,6 +9,7 @@ const schema = z.object({
   email: z.string().trim().email("Please enter a valid email").max(255),
   phone: z.string().trim().min(7, "Please enter a valid phone").max(30),
   interest: z.string().trim().max(100).optional(),
+  heardAbout: z.string().trim().max(100).optional(),
   message: z.string().trim().min(1, "Tell us a little about your needs").max(1500),
 });
 
@@ -24,6 +25,20 @@ const INTERESTS: { en: string; zh: string }[] = [
   { en: "Other", zh: "其他" },
 ];
 
+// Lets the clinic see which inquiries come from AI search (ChatGPT, Claude…) without asking at the front desk.
+const SOURCES: { en: string; zh: string }[] = [
+  { en: "Google search", zh: "Google 搜尋" },
+  { en: "Google Maps", zh: "Google 地圖" },
+  { en: "ChatGPT", zh: "ChatGPT" },
+  { en: "Claude", zh: "Claude" },
+  { en: "Other AI assistant (Gemini, Perplexity…)", zh: "其他 AI 助手（Gemini、Perplexity…）" },
+  { en: "Referred by my dentist", zh: "牙醫轉介" },
+  { en: "Friend or family", zh: "親友介紹" },
+  { en: "Social media", zh: "社群媒體" },
+  { en: "Walked by the clinic", zh: "路過看到診所" },
+  { en: "Other", zh: "其他" },
+];
+
 export function ConsultationForm() {
   const { t } = useT();
   const [values, setValues] = useState<FormState>({
@@ -31,6 +46,7 @@ export function ConsultationForm() {
     email: "",
     phone: "",
     interest: "",
+    heardAbout: "",
     message: "",
   });
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
@@ -63,7 +79,7 @@ export function ConsultationForm() {
           "感謝您的來訊，我們會在一個工作天內與您聯繫。",
         ),
       );
-      setValues({ name: "", email: "", phone: "", interest: "", message: "" });
+      setValues({ name: "", email: "", phone: "", interest: "", heardAbout: "", message: "" });
       setHoneypot("");
     } catch (error) {
       toast.error(
@@ -124,20 +140,36 @@ export function ConsultationForm() {
           />
         </Field>
       </div>
-      <Field label={t("I'm interested in", "我想了解的項目")} error={errors.interest}>
-        <select
-          value={values.interest}
-          onChange={(e) => onChange("interest", e.target.value)}
-          className={inputCls}
-        >
-          <option value="">{t("Select an option", "請選擇")}</option>
-          {INTERESTS.map((i) => (
-            <option key={i.en} value={i.en}>
-              {t(i.en, i.zh)}
-            </option>
-          ))}
-        </select>
-      </Field>
+      <div className="grid sm:grid-cols-2 gap-6">
+        <Field label={t("I'm interested in", "我想了解的項目")} error={errors.interest}>
+          <select
+            value={values.interest}
+            onChange={(e) => onChange("interest", e.target.value)}
+            className={inputCls}
+          >
+            <option value="">{t("Select an option", "請選擇")}</option>
+            {INTERESTS.map((i) => (
+              <option key={i.en} value={i.en}>
+                {t(i.en, i.zh)}
+              </option>
+            ))}
+          </select>
+        </Field>
+        <Field label={t("How did you hear about us?", "您是如何得知我們的？")} error={errors.heardAbout}>
+          <select
+            value={values.heardAbout}
+            onChange={(e) => onChange("heardAbout", e.target.value)}
+            className={inputCls}
+          >
+            <option value="">{t("Select an option", "請選擇")}</option>
+            {SOURCES.map((o) => (
+              <option key={o.en} value={o.en}>
+                {t(o.en, o.zh)}
+              </option>
+            ))}
+          </select>
+        </Field>
+      </div>
       <Field label={t("Tell us a little more", "請告訴我們更多")} error={errors.message}>
         <textarea
           rows={5}

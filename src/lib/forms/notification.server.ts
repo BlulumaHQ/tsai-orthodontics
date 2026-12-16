@@ -17,7 +17,7 @@ const labels: Record<SubmissionType, string> = {
 
 type SubmittedValues = Record<string, string | string[]>;
 const fields: Record<SubmissionType, readonly string[]> = {
-  consultation: ["name", "email", "phone", "interest", "message"],
+  consultation: ["name", "email", "phone", "interest", "heardAbout", "message"],
   "patient-intake": [
     "firstName",
     "middle",
