@@ -289,7 +289,7 @@ export const SERVICES: Service[] = (
         zh: "想知道矯正對你來說會是什麼樣子？",
       },
       faqs: [],
-      related: ["invisalign", "braces-and-fixed-appliances", "retainers"],
+      related: ["invisalign", "marpe", "retainers"],
       metaTitle: "Adult Orthodontics — Tsai Orthodontics Vancouver",
       metaDescription:
         "Adult orthodontic treatment in Vancouver with clear options, practical planning, and specialist-level guidance.",
@@ -370,7 +370,7 @@ export const SERVICES: Service[] = (
           aZh: "每個病例都不同，所以在看過你的牙齒之前，我們不提供固定報價。費用會依你的咬合複雜程度、預計的療程長短，以及是否需要搭配其他矯正裝置而定。為了給你準確的費用，我們會在免費初診諮詢時取得完整的矯正檢查紀錄，並做出完整評估。",
         },
       ],
-      related: ["children-and-teens", "adults", "retainers"],
+      related: ["invisalign", "children-and-teens", "adults"],
       metaTitle: "Braces & Fixed Appliances — Tsai Orthodontics Vancouver",
       metaDescription:
         "Braces and fixed orthodontic appliances in Vancouver for kids, teens and adults, planned by specialist orthodontist Dr. Andrew Tsai. Book a free consultation.",
@@ -456,7 +456,7 @@ export const SERVICES: Service[] = (
           aZh: "每個病例都不同，所以在看過你的牙齒之前，我們不提供固定報價。費用會依你的咬合複雜程度、所需的牙套數量與療程長短，以及是否需要搭配其他矯正裝置而定。為了給你準確的費用，我們會在免費初診諮詢時取得完整的矯正檢查紀錄，並做出完整評估。",
         },
       ],
-      related: ["adults", "children-and-teens", "retainers"],
+      related: ["braces-and-fixed-appliances", "adults", "children-and-teens"],
       metaTitle: "Invisalign & Clear Aligners in Vancouver — Tsai Orthodontics",
       metaDescription:
         "Invisalign clear aligners for adults and teens in Vancouver, planned and monitored by specialist orthodontist Dr. Andrew Tsai. Book a free consultation.",

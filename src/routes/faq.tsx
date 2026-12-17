@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero } from "@/components/site/PageHero";
 import { FAQ_GROUPS, ALL_FAQS } from "@/lib/faq-data";
 import { useT } from "@/lib/i18n";
@@ -12,7 +12,7 @@ export const Route = createFileRoute("/faq")({
       {
         name: "description",
         content:
-          "Answers to common questions about specialist orthodontic care at Tsai Orthodontics in Vancouver — consultations, treatment, insurance, financing.",
+          "Orthodontist FAQ, Vancouver: consultations, braces, Invisalign, kids' orthodontics, MARPE, insurance and retainers at Tsai Orthodontics on Main Street.",
       },
       { property: "og:title", content: "Frequently Asked Questions" },
       {
@@ -82,6 +82,20 @@ function FaqPage() {
                     <p className="mt-4 text-muted-foreground leading-relaxed">
                       {lang === "zh" ? item.aZh : item.a}
                     </p>
+                    {item.links && (
+                      <p className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+                        {item.links.map((l) => (
+                          <Link
+                            key={l.slug}
+                            to="/services/$slug"
+                            params={{ slug: l.slug }}
+                            className="text-primary border-b border-primary/40 hover:border-primary transition-colors"
+                          >
+                            {lang === "zh" ? l.zh : l.en} →
+                          </Link>
+                        ))}
+                      </p>
+                    )}
                   </details>
                 ))}
               </div>

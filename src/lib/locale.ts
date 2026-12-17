@@ -91,7 +91,7 @@ export const ZH_META: Record<string, ZhMeta> = {
   "/faq": {
     title: "常見問題｜溫哥華牙齒矯正專科 Tsai Orthodontics",
     description:
-      "關於溫哥華牙齒矯正的常見問題：諮詢、療程、Invisalign 隱形牙套、保險與付款方式，由 Tsai Orthodontics 為你解答。",
+      "溫哥華牙齒矯正常見問題：諮詢、Braces、Invisalign 隱形牙套、兒童矯正、MARPE、保險與保持器，由 Tsai Orthodontics 矯正專科為你解答。",
   },
   "/contact": {
     title: "聯絡我們｜溫哥華 Main Street 牙齒矯正專科 Tsai Orthodontics",

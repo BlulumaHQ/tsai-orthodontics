@@ -3,6 +3,8 @@ export interface FaqItem {
   a: string;
   qZh: string;
   aZh: string;
+  /** Related service pages (internal links shown under the answer). */
+  links?: { slug: string; en: string; zh: string }[];
 }
 
 export interface FaqGroup {
@@ -45,12 +47,20 @@ export const FAQ_GROUPS: FaqGroup[] = [
         qZh: "齒顎矯正專科醫師和一般牙醫有什麼不同？",
         a: "An orthodontist is a dentist who has completed an additional two to three years of full-time specialist training focused exclusively on tooth movement, bite, and facial development. Dr. Tsai is a certified specialist in orthodontics.",
         aZh: "齒顎矯正專科醫師是在完成牙醫學位之後，再接受兩到三年全職矯正專科訓練的牙科醫師，專注於牙齒移動、咬合與顏面發育。Dr. Tsai 為認證的齒顎矯正專科醫師。",
+        links: [
+          { slug: "children-and-teens", en: "Orthodontics for children & teens", zh: "兒童與青少年牙齒矯正" },
+          { slug: "marpe", en: "MARPE for adults", zh: "MARPE 成人上顎擴張" },
+        ],
       },
       {
         q: "How often will I have appointments?",
         qZh: "多久要回診一次？",
         a: "Most patients are seen every six to eight weeks. Aligner patients often have longer intervals between visits.",
         aZh: "大多數病患約每六到八週回診一次。隱形牙套的病患回診間隔通常較長。",
+        links: [
+          { slug: "braces-and-fixed-appliances", en: "Braces in Vancouver", zh: "牙齒矯正器 Braces" },
+          { slug: "invisalign", en: "Invisalign & clear aligners", zh: "Invisalign 隱形牙套" },
+        ],
       },
       {
         q: "Will treatment be uncomfortable?",
@@ -111,6 +121,9 @@ export const FAQ_GROUPS: FaqGroup[] = [
         qZh: "Braces 或隱形牙套拆下後接下來呢？",
         a: "You begin the retention phase. We custom-design your retainer, walk you through a wear schedule, and continue to see you for follow-up visits for up to a year to make sure everything is holding beautifully.",
         aZh: "接著進入維持期。我們會為您客製化保持器、說明配戴時程，並在後續長達一年的回診中持續追蹤，確保成果穩定維持。",
+        links: [
+          { slug: "retainers", en: "Retainers", zh: "保持器" },
+        ],
       },
       {
         q: "Do you support patients who were treated elsewhere?",
