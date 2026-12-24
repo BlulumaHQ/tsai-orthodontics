@@ -12,6 +12,7 @@ import { SITE } from "@/lib/site-data";
 import { SERVICES, localizedService } from "@/lib/services-data";
 import { useT } from "@/lib/i18n";
 import { ReviewsCarousel } from "@/components/site/ReviewsCarousel";
+import { KeyFacts, practiceFacts } from "@/components/site/KeyFacts";
 import { localizeMeta, matchLang, ZH_META } from "@/lib/locale";
 
 const pillarCraft = pillarCraftAsset.url;
@@ -27,13 +28,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Book a free consultation with Dr. Andrew Tsai, a specialist orthodontist on Main Street, Vancouver, offering braces and Invisalign for kids and adults.",
+          "Tsai Orthodontics: specialist orthodontist Dr. Andrew Tsai on Main Street, Vancouver. Braces, Invisalign and kids' care in English and Mandarin.",
       },
       { property: "og:title", content: "Tsai Orthodontics — Specialist Care, Made Personal" },
       {
         property: "og:description",
         content:
-          "Book a free consultation with Dr. Andrew Tsai, a specialist orthodontist on Main Street, Vancouver, offering braces and Invisalign for kids and adults.",
+          "Tsai Orthodontics: specialist orthodontist Dr. Andrew Tsai on Main Street, Vancouver. Braces, Invisalign and kids' care in English and Mandarin.",
       },
       { property: "og:type", content: "website" },
     ], matchLang(match), ZH_META["/"]),
@@ -63,8 +64,8 @@ function HomePage() {
         </>,
       ),
       tagline: t(
-        "Specialist orthodontic care in Vancouver, made to fit into your life, and delivered with craft, care and clarity.",
-        "溫哥華的齒顎矯正專科照護，貼合你的生活節奏，並以工藝、關懷與清晰為本。",
+        "Tsai Orthodontics is a specialist orthodontic practice on Main Street in Vancouver, led by Dr. Andrew Tsai, offering braces, Invisalign and early treatment for children, teens and adults. Care is in English and Mandarin, and our staff also speak Cantonese.",
+        "Tsai Orthodontics 是位於溫哥華 Main Street 的齒顎矯正專科診所，由 Dr. Andrew Tsai 主持，為兒童、青少年與成人提供 Braces、Invisalign 隱形牙套與兒童早期矯正。我們以英文與中文（國語）看診，診所同仁也能以廣東話溝通。",
       ),
       align: "center" as const,
       objectPosition: "right",
@@ -306,6 +307,7 @@ function HomePage() {
               Craft · Care · Clarity · Convenience
             </span>
           </div>
+          <KeyFacts items={practiceFacts()} className="mt-10 lg:mt-16 max-w-3xl" />
         </div>
       </section>
 

@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
+import { KeyFacts, practiceFacts } from "@/components/site/KeyFacts";
 import { SERVICES, localizedService } from "@/lib/services-data";
 import { SITE } from "@/lib/site-data";
 import { useT } from "@/lib/i18n";
@@ -16,7 +17,7 @@ export const Route = createFileRoute("/services/")({
       {
         name: "description",
         content:
-          "Specialist orthodontic care for children, teens, and adults in Vancouver. Braces, Invisalign, Phase I treatment, MARPE, airway-friendly orthodontics, and retainers — all planned personally by Dr. Andrew Tsai.",
+          "Orthodontic services in Vancouver: braces, Invisalign, kids' and adult care, Phase I, MARPE and retainers by Dr. Andrew Tsai. English & Mandarin.",
       },
       { property: "og:title", content: "Our Services — Tsai Orthodontics" },
       {
@@ -37,10 +38,12 @@ function ServicesIndex() {
         eyebrow={t("Our Services", "矯正服務")}
         title={t("Our Services", "我們的矯正服務")}
         intro={t(
-          "Specialist orthodontic care for children, teens, and adults in Vancouver.",
-          "為溫哥華的兒童、青少年與成人提供的齒顎矯正專科照護。",
+          "Tsai Orthodontics offers specialist orthodontic care for children, teens and adults at 3431 Main Street in Vancouver: braces, Invisalign, Phase I early treatment, airway friendly orthodontics, MARPE and retainers. Every plan is designed by Dr. Andrew Tsai, and care is offered in English and Mandarin; our staff also speak Cantonese.",
+          "Tsai Orthodontics 在溫哥華 3431 Main Street，為兒童、青少年與成人提供齒顎矯正專科照護：Braces 矯正器、Invisalign 隱形牙套、Phase I 兒童早期矯正、呼吸道友善矯正、MARPE 與維持器。每一份計畫皆由 Dr. Andrew Tsai 設計，我們以英文與中文（國語）看診，診所同仁也能以廣東話溝通。",
         )}
-      />
+      >
+        <KeyFacts items={practiceFacts()} className="mt-10 max-w-2xl" />
+      </PageHero>
 
       <section className="px-6 lg:px-10 pb-16 lg:pb-24">
         <div className="max-w-4xl mx-auto">

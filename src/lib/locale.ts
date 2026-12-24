@@ -66,7 +66,7 @@ export const ZH_META: Record<string, ZhMeta> = {
   "/": {
     title: "溫哥華牙齒矯正專科醫生 Dr. Andrew Tsai｜Tsai Orthodontics",
     description:
-      "Dr. Andrew Tsai 是溫哥華 Main Street 的齒顎矯正專科醫生，為兒童、青少年與成人提供牙齒矯正、Invisalign 隱形牙套與 MARPE。可用國語、廣東話溝通，歡迎預約免費初診諮詢。",
+      "Tsai Orthodontics 是溫哥華 Main Street 的齒顎矯正專科診所，Dr. Andrew Tsai 為兒童、青少年與成人提供 Braces、Invisalign 與 MARPE。英文、國語看診，免費初診。",
   },
   "/about-the-doctors": {
     title: "認識醫師｜溫哥華齒顎矯正專科醫生 Dr. Andrew Tsai｜Tsai Orthodontics",
@@ -81,7 +81,7 @@ export const ZH_META: Record<string, ZhMeta> = {
   "/services": {
     title: "矯正服務｜溫哥華牙齒矯正、隱形牙套、MARPE｜Tsai Orthodontics",
     description:
-      "溫哥華齒顎矯正專科診所的完整服務：兒童與青少年矯正、成人矯正、傳統矯正器、Invisalign 隱形牙套、兒童早期矯正、MARPE 與維持器，皆由 Dr. Andrew Tsai 親自規劃。",
+      "溫哥華齒顎矯正專科服務：兒童與成人矯正、Braces、Invisalign 隱形牙套、Phase I、MARPE 與維持器，由 Dr. Andrew Tsai 規劃。英文、國語看診。",
   },
   "/new-patients": {
     title: "新病患須知｜溫哥華牙齒矯正 Tsai Orthodontics",
@@ -108,34 +108,34 @@ export const ZH_META: Record<string, ZhMeta> = {
 export const ZH_SERVICE_META: Record<string, ZhMeta> = {
   "children-and-teens": {
     title: "兒童與青少年牙齒矯正｜溫哥華矯正專科 Tsai Orthodontics",
-    description: "溫哥華兒童與青少年牙齒矯正，由齒顎矯正專科醫生 Dr. Andrew Tsai 評估最適合的時機與療程。",
+    description: "溫哥華 Main Street 的 Tsai Orthodontics，由矯正專科 Dr. Andrew Tsai 依孩子成長評估兒童與青少年牙齒矯正的時機。英文、國語看診，同仁也說廣東話。",
   },
   adults: {
     title: "成人牙齒矯正｜溫哥華矯正專科 Tsai Orthodontics",
-    description: "溫哥華成人牙齒矯正：Invisalign 隱形牙套或矯正器，由矯正專科醫生依你的咬合量身規劃。",
+    description: "溫哥華成人牙齒矯正：Invisalign 隱形牙套或矯正器，由矯正專科 Dr. Andrew Tsai 在 Main Street 診所量身規劃。英文、國語看診，免費初診諮詢。",
   },
   "braces-and-fixed-appliances": {
     title: "牙齒矯正器 Braces｜溫哥華矯正專科 Tsai Orthodontics",
-    description: "溫哥華傳統矯正器與固定式矯正裝置，由齒顎矯正專科醫生精準規劃每一步牙齒移動。",
+    description: "溫哥華傳統矯正器 Braces，適合兒童、青少年與成人，由矯正專科 Dr. Andrew Tsai 在 Main Street 診所規劃。英文、國語看診，免費初診諮詢。",
   },
   invisalign: {
     title: "溫哥華隱適美 Invisalign 隱形牙套｜矯正專科 Tsai Orthodontics",
-    description: "溫哥華 Invisalign 隱適美隱形牙套，由齒顎矯正專科醫生以數位方式規劃並定期追蹤。歡迎預約免費諮詢。",
+    description: "溫哥華 Invisalign 隱適美隱形牙套，適合成人與青少年，由矯正專科 Dr. Andrew Tsai 數位規劃並追蹤。Main Street 診所，英文、國語看診。",
   },
   "phase-i-treatment": {
     title: "兒童早期矯正 Phase I｜溫哥華矯正專科 Tsai Orthodontics",
-    description: "溫哥華兒童早期矯正（Phase I）。由矯正專科醫生判斷孩子是否需要及早介入，以及最佳時機。",
+    description: "溫哥華兒童早期矯正 Phase I，適合約 8 到 11 歲的孩子，只在時機真正重要時才建議。Dr. Andrew Tsai，Main Street 診所，英文、國語看診。",
   },
   "airway-friendly-orthodontics": {
     title: "呼吸道友善矯正｜溫哥華矯正專科 Tsai Orthodontics",
-    description: "溫哥華呼吸道友善矯正：在規劃牙齒矯正時，一併考量呼吸道與顎骨的發展。",
+    description: "溫哥華呼吸道友善矯正：Dr. Andrew Tsai 不只看牙齒，也評估孩子顎骨發育與呼吸。Main Street 診所，英文、國語看診，同仁也說廣東話。",
   },
   marpe: {
     title: "MARPE 上顎骨擴張｜溫哥華矯正專科 Tsai Orthodontics",
-    description: "溫哥華 MARPE 免手術上顎擴張：以 TADs 骨釘輔助，適合上顎狹窄的青少年與成人，由齒顎矯正專科醫生 Dr. Andrew Tsai 評估與執行。",
+    description: "溫哥華 MARPE 免手術上顎擴張：以 TADs 骨釘輔助，適合上顎狹窄的青少年與成人，由矯正專科 Dr. Andrew Tsai 評估與執行。英文、國語看診。",
   },
   retainers: {
     title: "矯正維持器 Retainers｜溫哥華矯正專科 Tsai Orthodontics",
-    description: "矯正後的維持器，幫你長久保持矯正成果。Tsai Orthodontics，溫哥華齒顎矯正專科診所。",
+    description: "溫哥華矯正維持器：透明、固定式與補製維持器，Tsai Orthodontics Main Street 診所，也歡迎在別處矯正的病患。英文、國語看診。",
   },
 };

@@ -215,7 +215,7 @@ export const SERVICES: Service[] = (
       related: ["phase-i-treatment", "braces-and-fixed-appliances", "invisalign"],
       metaTitle: "Children's Orthodontics — Tsai Orthodontics Vancouver",
       metaDescription:
-        "Orthodontic care for children and teens in Vancouver, timed around growth and explained clearly for families.",
+        "Children's and teen orthodontics in Vancouver at Tsai Orthodontics on Main Street. Dr. Andrew Tsai times treatment to growth. English & Mandarin.",
     },
     {
       slug: "adults",
@@ -292,7 +292,7 @@ export const SERVICES: Service[] = (
       related: ["invisalign", "marpe", "retainers"],
       metaTitle: "Adult Orthodontics — Tsai Orthodontics Vancouver",
       metaDescription:
-        "Adult orthodontic treatment in Vancouver with clear options, practical planning, and specialist-level guidance.",
+        "Adult orthodontics in Vancouver: Invisalign or braces planned by specialist Dr. Andrew Tsai on Main Street. English & Mandarin. Free consultation.",
     },
     {
       slug: "braces-and-fixed-appliances",
@@ -373,7 +373,7 @@ export const SERVICES: Service[] = (
       related: ["invisalign", "children-and-teens", "adults"],
       metaTitle: "Braces & Fixed Appliances — Tsai Orthodontics Vancouver",
       metaDescription:
-        "Braces and fixed orthodontic appliances in Vancouver for kids, teens and adults, planned by specialist orthodontist Dr. Andrew Tsai. Book a free consultation.",
+        "Braces in Vancouver for kids, teens and adults, planned by specialist orthodontist Dr. Andrew Tsai on Main Street. English & Mandarin. Free consultation.",
     },
     {
       slug: "invisalign",
@@ -459,7 +459,7 @@ export const SERVICES: Service[] = (
       related: ["braces-and-fixed-appliances", "adults", "children-and-teens"],
       metaTitle: "Invisalign & Clear Aligners in Vancouver — Tsai Orthodontics",
       metaDescription:
-        "Invisalign clear aligners for adults and teens in Vancouver, planned and monitored by specialist orthodontist Dr. Andrew Tsai. Book a free consultation.",
+        "Invisalign in Vancouver for adults and teens, planned by specialist orthodontist Dr. Andrew Tsai on Main Street. English & Mandarin. Free consultation.",
     },
     {
       slug: "phase-i-treatment",
@@ -533,7 +533,7 @@ export const SERVICES: Service[] = (
       related: ["children-and-teens", "airway-friendly-orthodontics", "marpe"],
       metaTitle: "Phase I Treatment — Tsai Orthodontics Vancouver",
       metaDescription:
-        "Early orthodontic guidance for children in Vancouver when growth patterns suggest future problems.",
+        "Phase I early orthodontic treatment in Vancouver for kids ages 8 to 11, only when timing matters. Dr. Andrew Tsai, Main Street. English & Mandarin.",
     },
     {
       slug: "airway-friendly-orthodontics",
@@ -601,7 +601,7 @@ export const SERVICES: Service[] = (
       related: ["phase-i-treatment", "marpe", "children-and-teens"],
       metaTitle: "Airway Friendly Orthodontics — Tsai Orthodontics Vancouver",
       metaDescription:
-        "Airway friendly orthodontic planning in Vancouver that considers growth, facial structure, and developing bites.",
+        "Airway friendly orthodontics in Vancouver: Dr. Andrew Tsai checks jaw growth and breathing, not just teeth. Main Street. English & Mandarin.",
     },
     {
       slug: "marpe",
@@ -742,7 +742,7 @@ export const SERVICES: Service[] = (
       related: ["airway-friendly-orthodontics", "phase-i-treatment", "adults"],
       metaTitle: "MARPE / TADs Palatal Expansion — Tsai Orthodontics Vancouver",
       metaDescription:
-        "MARPE in Vancouver: non-surgical palatal expansion with TADs for teens and adults with a narrow upper jaw, by specialist orthodontist Dr. Andrew Tsai.",
+        "MARPE in Vancouver: non-surgical palatal expansion with TADs for teens and adults, by specialist orthodontist Dr. Andrew Tsai. English & Mandarin.",
     },
     {
       slug: "retainers",
@@ -806,7 +806,7 @@ export const SERVICES: Service[] = (
       related: ["braces-and-fixed-appliances", "invisalign", "adults"],
       metaTitle: "Orthodontic Retainers — Tsai Orthodontics Vancouver",
       metaDescription:
-        "Clear retainers, fixed retainers, replacement retainers, and long-term orthodontic retention care in Vancouver.",
+        "Orthodontic retainers in Vancouver: clear, fixed and replacement retainers at Tsai Orthodontics on Main Street. English & Mandarin. Free consultation.",
     },
   ] as Omit<Service, "gallery">[]
 ).map((s) => {
@@ -844,3 +844,39 @@ export function localizedService(s: Service, lang: Lang): Service {
     })),
   };
 }
+
+/** Answer-first opening paragraph shown directly under each service page H1. */
+export const SERVICE_ANSWERS: Record<string, { en: string; zh: string }> = {
+  "children-and-teens": {
+    en: "Tsai Orthodontics is a specialist orthodontic practice on Main Street in Vancouver where Dr. Andrew Tsai evaluates children and teens and times treatment around their natural growth. Most children only need comprehensive treatment once their adult teeth are in; a small number benefit from early Phase I treatment. Visits are in English or Mandarin, and our staff also speak Cantonese.",
+    zh: "Tsai Orthodontics 是位於溫哥華 Main Street 的齒顎矯正專科診所，由 Dr. Andrew Tsai 為兒童與青少年做評估，並依孩子的自然成長安排矯正時機。大多數孩子只需要在恆牙長齊後做完整矯正，少數才需要 Phase I 早期治療。我們以英文或中文（國語）看診，診所同仁也能以廣東話溝通。",
+  },
+  adults: {
+    en: "Tsai Orthodontics, on Main Street in Vancouver, treats adults of any age with Invisalign clear aligners or modern braces, planned by specialist orthodontist Dr. Andrew Tsai. It is for adults who never had treatment, whose teeth have drifted, or who are preparing for other dental work. Care is offered in English and Mandarin, and our staff also speak Cantonese.",
+    zh: "Tsai Orthodontics 位於溫哥華 Main Street，由齒顎矯正專科醫生 Dr. Andrew Tsai 以 Invisalign 隱形牙套或現代矯正器，為各年齡層的成人規劃矯正。適合小時候沒有矯正過、牙齒逐年移位，或正在為其他牙科治療做準備的成人。我們以英文與中文（國語）看診，診所同仁也能以廣東話溝通。",
+  },
+  "braces-and-fixed-appliances": {
+    en: "Tsai Orthodontics in Vancouver offers braces and fixed appliances for children, teens and adults, planned by specialist orthodontist Dr. Andrew Tsai at our Main Street practice. Braces are often the right choice for significant crowding or spacing, overbites, underbites, crossbites and rotated teeth. We see patients in English and Mandarin, and our staff also speak Cantonese.",
+    zh: "Tsai Orthodontics 在溫哥華 Main Street 診所，由齒顎矯正專科醫生 Dr. Andrew Tsai 為兒童、青少年與成人規劃傳統矯正器與固定式矯正裝置。對於較嚴重的擁擠或縫隙、深咬、戽斗、錯咬與旋轉的牙齒，矯正器往往是對的選擇。我們以英文與中文（國語）看診，診所同仁也能以廣東話溝通。",
+  },
+  invisalign: {
+    en: "Tsai Orthodontics provides Invisalign clear aligners for adults and teens in Vancouver, digitally planned and monitored by specialist orthodontist Dr. Andrew Tsai at our Main Street practice. Aligners are clear and removable, worn about 22 hours a day, and suit many (but not all) cases. Consultations are in English or Mandarin, and our staff also speak Cantonese.",
+    zh: "Tsai Orthodontics 在溫哥華 Main Street 診所，為成人與青少年提供 Invisalign 隱形牙套，由齒顎矯正專科醫生 Dr. Andrew Tsai 以數位方式規劃並追蹤。牙套透明、可拆卸，每天約配戴 22 小時，適合許多（但不是所有）病例。諮詢可用英文或中文（國語），診所同仁也能以廣東話溝通。",
+  },
+  "phase-i-treatment": {
+    en: "Phase I treatment at Tsai Orthodontics is early orthodontic treatment for Vancouver children who still have most of their baby teeth, usually between ages eight and eleven. Dr. Andrew Tsai recommends it at our Main Street practice only when a developing problem is easier to correct while a child is still growing. Families can talk with us in English or Mandarin, and our staff also speak Cantonese.",
+    zh: "Tsai Orthodontics 的 Phase I 兒童早期矯正，適合溫哥華還保有大部分乳牙的孩子，通常在 8 到 11 歲之間。只有當某個發育中的問題趁孩子還在成長時較容易矯正，Dr. Andrew Tsai 才會在 Main Street 診所建議進行。家長可用英文或中文（國語）與我們溝通，診所同仁也能以廣東話溝通。",
+  },
+  "airway-friendly-orthodontics": {
+    en: "At Tsai Orthodontics on Main Street in Vancouver, airway friendly orthodontics means Dr. Andrew Tsai looks beyond straight teeth to how a child's jaws, face and breathing are developing. It is for families concerned about a narrow upper jaw, mouth breathing, snoring or disrupted sleep alongside crooked teeth. We see patients in English and Mandarin, and our staff also speak Cantonese.",
+    zh: "在溫哥華 Main Street 的 Tsai Orthodontics，呼吸道友善矯正代表 Dr. Andrew Tsai 不只看牙齒是否整齊，也一併評估孩子的顎骨、臉部與呼吸的發育。適合擔心孩子上顎狹窄、用口呼吸、打鼾或睡眠中斷，同時牙齒也不整齊的家庭。我們以英文與中文（國語）看診，診所同仁也能以廣東話溝通。",
+  },
+  marpe: {
+    en: "Tsai Orthodontics offers MARPE (Miniscrew-Assisted Rapid Palatal Expansion) in Vancouver: non-surgical widening of a narrow upper jaw for older teens and adults, using an expander anchored to the palate with TADs. Specialist orthodontist Dr. Andrew Tsai evaluates and performs it at our Main Street practice. Care is offered in English and Mandarin, and our staff also speak Cantonese.",
+    zh: "Tsai Orthodontics 在溫哥華提供 MARPE（骨釘輔助快速上顎擴張）：以 TADs 骨釘將擴張器固定在上顎，為上顎狹窄的青少年與成人進行免手術擴張。由齒顎矯正專科醫生 Dr. Andrew Tsai 在 Main Street 診所評估與執行。我們以英文與中文（國語）看診，診所同仁也能以廣東話溝通。",
+  },
+  retainers: {
+    en: "Tsai Orthodontics provides orthodontic retainers in Vancouver (clear, fixed and replacement retainers) to keep teeth from drifting back after braces or aligners. Dr. Andrew Tsai's Main Street practice also welcomes patients treated elsewhere who need a replacement or a check on an old retainer. We see patients in English and Mandarin, and our staff also speak Cantonese.",
+    zh: "Tsai Orthodontics 在溫哥華提供矯正維持器，包括透明維持器、固定式維持器與補製維持器，防止牙齒在拆下矯正器或隱形牙套後移回原位。Dr. Andrew Tsai 的 Main Street 診所也歡迎在別處矯正、需要補製或檢查舊維持器的病患。我們以英文與中文（國語）看診，診所同仁也能以廣東話溝通。",
+  },
+};

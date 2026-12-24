@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import {
+  SERVICE_ANSWERS,
   SERVICE_BY_SLUG,
   localizedService,
   type Service,
@@ -9,6 +10,7 @@ import {
 import { SITE } from "@/lib/site-data";
 import { useT } from "@/lib/i18n";
 import { Zoomable } from "@/components/site/Zoomable";
+import { KeyFacts, practiceFacts } from "@/components/site/KeyFacts";
 import { localizeMeta, matchLang, ZH_SERVICE_META } from "@/lib/locale";
 
 export const Route = createFileRoute("/services/$slug")({
@@ -135,6 +137,14 @@ function ServicePage() {
       {/* BODY */}
       <section className="px-6 lg:px-10 py-12 lg:py-20">
         <div className="max-w-2xl mx-auto space-y-8">
+          {SERVICE_ANSWERS[service.slug] && (
+            <>
+              <p className="text-lg md:text-xl leading-relaxed text-foreground/85 text-pretty">
+                {pick(SERVICE_ANSWERS[service.slug].en, SERVICE_ANSWERS[service.slug].zh)}
+              </p>
+              <KeyFacts items={practiceFacts()} />
+            </>
+          )}
           {service.body.map((block, i) => (
             <BodyBlock key={i} block={block} pick={pick} />
           ))}
