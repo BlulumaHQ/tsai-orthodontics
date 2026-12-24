@@ -77,6 +77,9 @@ export const Route = createFileRoute("/services/$slug")({
   notFoundComponent: () => <NotFound />,
 });
 
+// Service pages that link to the Braces vs Invisalign patient-question page.
+const COMPARE_SLUGS = new Set(["braces-and-fixed-appliances", "invisalign", "adults"]);
+
 function NotFound() {
   const { t } = useT();
   return (
@@ -148,6 +151,16 @@ function ServicePage() {
           {service.body.map((block, i) => (
             <BodyBlock key={i} block={block} pick={pick} />
           ))}
+          {COMPARE_SLUGS.has(service.slug) && (
+            <p className="text-sm">
+              <Link
+                to="/braces-vs-invisalign"
+                className="text-primary border-b border-primary/40 hover:border-primary transition-colors"
+              >
+                {t("Braces vs Invisalign: which is right for me?", "Braces 矯正器和 Invisalign 隱形牙套，哪個適合我？")} →
+              </Link>
+            </p>
+          )}
         </div>
       </section>
 

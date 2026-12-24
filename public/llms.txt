@@ -48,5 +48,6 @@ The site is also available in Traditional Chinese under /zh-tw/, e.g. https://ts
 - [What Sets Us Apart](https://tsaiorthodontics.ca/what-sets-us-apart)
 - [New Patients](https://tsaiorthodontics.ca/new-patients)
 - [FAQ](https://tsaiorthodontics.ca/faq)
+- [Braces vs Invisalign: which is right for me?](https://tsaiorthodontics.ca/braces-vs-invisalign)
 - [Dentist Referral](https://tsaiorthodontics.ca/dentist-referral)
 - [Contact & book a consultation](https://tsaiorthodontics.ca/contact)

@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutTheDoctorsRouteImport } from './routes/about-the-doctors'
+import { Route as BracesVsInvisalignRouteImport } from './routes/braces-vs-invisalign'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DentistReferralRouteImport } from './routes/dentist-referral'
 import { Route as FaqRouteImport } from './routes/faq'
@@ -33,6 +34,11 @@ const IndexRoute = IndexRouteImport.update({
 const AboutTheDoctorsRoute = AboutTheDoctorsRouteImport.update({
   id: '/about-the-doctors',
   path: '/about-the-doctors',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BracesVsInvisalignRoute = BracesVsInvisalignRouteImport.update({
+  id: '/braces-vs-invisalign',
+  path: '/braces-vs-invisalign',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -107,6 +113,7 @@ const ApiPublicSubmissionsTypeRoute =
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-the-doctors': typeof AboutTheDoctorsRouteWithChildren
+  '/braces-vs-invisalign': typeof BracesVsInvisalignRoute
   '/contact': typeof ContactRoute
   '/dentist-referral': typeof DentistReferralRoute
   '/faq': typeof FaqRoute
@@ -123,6 +130,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/braces-vs-invisalign': typeof BracesVsInvisalignRoute
   '/contact': typeof ContactRoute
   '/dentist-referral': typeof DentistReferralRoute
   '/faq': typeof FaqRoute
@@ -140,6 +148,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about-the-doctors': typeof AboutTheDoctorsRouteWithChildren
+  '/braces-vs-invisalign': typeof BracesVsInvisalignRoute
   '/contact': typeof ContactRoute
   '/dentist-referral': typeof DentistReferralRoute
   '/faq': typeof FaqRoute
@@ -159,6 +168,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about-the-doctors'
+    | '/braces-vs-invisalign'
     | '/contact'
     | '/dentist-referral'
     | '/faq'
@@ -175,6 +185,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/braces-vs-invisalign'
     | '/contact'
     | '/dentist-referral'
     | '/faq'
@@ -191,6 +202,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about-the-doctors'
+    | '/braces-vs-invisalign'
     | '/contact'
     | '/dentist-referral'
     | '/faq'
@@ -209,6 +221,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutTheDoctorsRoute: typeof AboutTheDoctorsRouteWithChildren
+  BracesVsInvisalignRoute: typeof BracesVsInvisalignRoute
   ContactRoute: typeof ContactRoute
   DentistReferralRoute: typeof DentistReferralRoute
   FaqRoute: typeof FaqRoute
@@ -233,6 +246,13 @@ declare module '@tanstack/react-router' {
       path: '/about-the-doctors'
       fullPath: '/about-the-doctors'
       preLoaderRoute: typeof AboutTheDoctorsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/braces-vs-invisalign': {
+      id: '/braces-vs-invisalign'
+      path: '/braces-vs-invisalign'
+      fullPath: '/braces-vs-invisalign'
+      preLoaderRoute: typeof BracesVsInvisalignRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -362,6 +382,7 @@ const ServicesRouteWithChildren = ServicesRoute._addFileChildren(
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutTheDoctorsRoute: AboutTheDoctorsRouteWithChildren,
+  BracesVsInvisalignRoute: BracesVsInvisalignRoute,
   ContactRoute: ContactRoute,
   DentistReferralRoute: DentistReferralRoute,
   FaqRoute: FaqRoute,

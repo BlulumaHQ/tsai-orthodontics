@@ -98,6 +98,11 @@ export const ZH_META: Record<string, ZhMeta> = {
     description:
       "Tsai Orthodontics 位於溫哥華 3431 Main Street。預約免費初診諮詢，請致電 604-636-2686。週二至週六上午 10 點至下午 6 點。",
   },
+  "/braces-vs-invisalign": {
+    title: "Braces 還是 Invisalign？溫哥華牙齒矯正怎麼選｜Tsai Orthodontics",
+    description:
+      "溫哥華牙齒矯正：Braces 矯正器和 Invisalign 隱形牙套哪個適合你？矯正專科 Dr. Andrew Tsai 依咬合給建議。英文、國語看診，免費初診諮詢。",
+  },
   "/dentist-referral": {
     title: "牙醫轉診｜溫哥華齒顎矯正專科 Tsai Orthodontics",
     description:

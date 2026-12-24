@@ -3,7 +3,7 @@ import type {} from "@tanstack/react-start";
 import { SERVICES, SERVICE_GALLERIES } from "@/lib/services-data";
 import { SITE_ORIGIN, absoluteUrl, type Lang } from "@/lib/locale";
 
-const LASTMOD = "2026-11-15";
+const LASTMOD = "2026-12-24";
 
 interface SitemapEntry {
   path: string;
@@ -40,6 +40,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/services", changefreq: "monthly", priority: "0.8" },
           { path: "/new-patients", changefreq: "monthly", priority: "0.8" },
           { path: "/faq", changefreq: "monthly", priority: "0.7" },
+          { path: "/braces-vs-invisalign", changefreq: "monthly", priority: "0.7" },
           { path: "/dentist-referral", changefreq: "yearly", priority: "0.6" },
           { path: "/contact", changefreq: "yearly", priority: "0.9" },
           ...SERVICES.map((s) => ({
