@@ -178,18 +178,18 @@ function HomePage() {
     <>
       {/* HERO */}
       <section className="relative isolate lg:h-[100svh] lg:min-h-[640px] w-full overflow-hidden bg-foreground max-lg:pt-[100px]">
-        <div className="max-lg:relative max-lg:aspect-square max-lg:max-h-[75svh] max-lg:mx-auto lg:absolute lg:inset-0 z-0">
+        <div className="max-lg:relative max-lg:aspect-square max-lg:max-h-[75svh] max-lg:mx-auto lg:absolute lg:inset-x-0 lg:bottom-0 lg:top-[116px] z-0">
           {HERO_SLIDES.map((s, i) => {
             const isRight = s.objectPosition === "right";
             const isTop = s.objectPosition === "top";
             const isStorefront = s.objectPosition === "storefront";
             // Phones and portrait tablets show each photo in a square frame so people and the sign stay whole.
             const positionClass = isStorefront
-              ? "max-lg:[object-position:25%_center] lg:[object-position:20%_0%]"
+              ? "max-lg:[object-position:25%_center] lg:[object-position:20%_100%]"
               : isRight
               ? "max-lg:[object-position:70%_40%] lg:[object-position:right]"
               : isTop
-                ? "max-lg:[object-position:66%_30%] lg:[object-position:50%_40%]"
+                ? "max-lg:[object-position:66%_30%] lg:[object-position:50%_0%]"
                 : "[object-position:center]";
             const mobileSrc = (s as { mobileSrc?: string }).mobileSrc;
             const video = (s as { video?: string }).video;
@@ -212,7 +212,10 @@ function HomePage() {
               </picture>
                 {isStorefront ? (
                   <div className="absolute inset-x-0 bottom-0 h-[68%] bg-gradient-to-t from-foreground/75 via-foreground/45 to-transparent" />
-                ) : null}
+                ) : (
+                  // Desktop copy sits on the left, clear of the people; shade only that side.
+                  <div className="absolute inset-0 max-lg:hidden bg-gradient-to-r from-foreground/65 via-foreground/30 via-40% to-transparent to-62%" />
+                )}
                 {video ? (
                   <video
                     src={video}
@@ -237,9 +240,10 @@ function HomePage() {
 
         <div
           key={activeHeroSlide.src}
-          className="relative z-20 lg:h-full flex flex-col max-lg:-mt-10 max-lg:min-h-[530px] max-lg:justify-start max-lg:pb-28 lg:pt-32 lg:pb-20 xl:pb-28 px-6 lg:px-12 lg:justify-end items-center text-center"
+          className="relative z-20 lg:h-full flex flex-col max-lg:-mt-10 max-lg:min-h-[530px] max-lg:justify-start max-lg:pb-28 lg:pt-32 lg:pb-20 xl:pb-28 px-6 lg:px-12 lg:justify-end items-center text-center lg:text-left"
         >
-          <h1 className="flex flex-col items-center">
+          <div className="flex flex-col items-center lg:w-full lg:max-w-[1200px] lg:items-start">
+          <h1 className="flex flex-col items-center lg:items-start">
             <span className="block text-primary/90 text-[11px] uppercase tracking-[0.3em] mb-4 lg:mb-6 font-sans font-normal">
               {activeHeroSlide.eyebrow}
             </span>
@@ -264,6 +268,7 @@ function HomePage() {
             >
               {t("Meet Dr. Andrew Tsai", "認識 Dr. Andrew Tsai")}
             </Link>
+          </div>
           </div>
         </div>
 
