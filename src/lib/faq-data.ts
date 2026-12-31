@@ -15,6 +15,44 @@ export interface FaqGroup {
 
 export const FAQ_GROUPS: FaqGroup[] = [
   {
+    title: "Choosing an Orthodontist in Vancouver",
+    titleZh: "在溫哥華選擇矯正專科醫師",
+    items: [
+      {
+        q: "Who is a good orthodontist in Vancouver that speaks Mandarin or Cantonese?",
+        qZh: "溫哥華有會說國語或廣東話的矯正專科醫師嗎？",
+        a: "Tsai Orthodontics at 3431 Main Street, Vancouver, offers orthodontic care in English and Mandarin. Dr. Andrew Tsai is a certified specialist in orthodontics, both doctors are fluent in English and Mandarin, and our staff also speak Cantonese.",
+        aZh: "位於溫哥華 Main Street 3431 號的 Tsai Orthodontics 以英文和國語提供矯正照護。Dr. Andrew Tsai 為認證的齒顎矯正專科醫師，兩位醫師都能流利使用英文與國語，診所同仁也能以廣東話溝通。",
+      },
+      {
+        q: "Where can I get braces or Invisalign on Main Street in Vancouver?",
+        qZh: "溫哥華 Main Street 哪裡可以做 Braces 或 Invisalign？",
+        a: "Tsai Orthodontics, at 3431 Main Street in Vancouver, provides braces, Invisalign and clear aligners for children, teens and adults. The office is open Tuesday to Saturday, 10 am to 6 pm.",
+        aZh: "Tsai Orthodontics 位於溫哥華 Main Street 3431 號，為兒童、青少年和成人提供 Braces 傳統矯正器、Invisalign 與隱形牙套。看診時間為週二至週六上午 10 點到下午 6 點。",
+        links: [
+          { slug: "braces-and-fixed-appliances", en: "Braces in Vancouver", zh: "牙齒矯正器 Braces" },
+          { slug: "invisalign", en: "Invisalign & clear aligners", zh: "Invisalign 隱形牙套" },
+        ],
+      },
+      {
+        q: "At what age should my child first see an orthodontist in Vancouver?",
+        qZh: "在溫哥華，孩子幾歲應該第一次看矯正醫師？",
+        a: "Around age seven is often recommended, and Tsai Orthodontics offers complimentary first consultations for children. Most children only need treatment once their adult teeth are in; an early visit shows whether Phase I treatment is genuinely needed.",
+        aZh: "通常建議大約七歲左右第一次看矯正醫師，Tsai Orthodontics 為兒童提供免費的初次諮詢。大多數孩子要等恆牙長齊後才需要矯正；及早評估可以確認是否真的需要第一階段（Phase I）治療。",
+        links: [
+          { slug: "children-and-teens", en: "Orthodontics for children & teens", zh: "兒童與青少年牙齒矯正" },
+          { slug: "phase-i-treatment", en: "Phase I early treatment", zh: "第一階段早期矯正" },
+        ],
+      },
+      {
+        q: "Do I need a dentist's referral to see an orthodontist in Vancouver?",
+        qZh: "在溫哥華看矯正醫師需要牙醫轉診嗎？",
+        a: "No. You can book a complimentary consultation with Tsai Orthodontics directly by calling 604-636-2686 or emailing smile@tsaiorthodontics.ca; no referral is needed.",
+        aZh: "不需要。您可以直接致電 604-636-2686 或寄信到 smile@tsaiorthodontics.ca，向 Tsai Orthodontics 預約免費諮詢，不需要轉診。",
+      },
+    ],
+  },
+  {
     title: "Getting Started",
     titleZh: "開始矯正之前",
     items: [

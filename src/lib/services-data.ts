@@ -208,14 +208,32 @@ export const SERVICES: Service[] = (
         {
           q: "When should my child first visit?",
           qZh: "孩子幾歲適合第一次來看矯正？",
-          a: "Around age seven is often recommended.",
-          aZh: "我們通常建議孩子在七歲左右進行第一次矯正評估。",
+          a: "Around age seven is often recommended. At Tsai Orthodontics that first visit is a complimentary evaluation, and for many children it ends with: everything's developing well, see you in a year.",
+          aZh: "我們通常建議孩子在七歲左右進行第一次矯正評估。在 Tsai Orthodontics，第一次評估是免費的；對許多孩子來說，結論往往是：一切發育良好，我們一年後見。",
+        },
+        {
+          q: "Who is a good orthodontist for kids in Vancouver?",
+          qZh: "溫哥華有適合兒童的矯正專科醫師嗎？",
+          a: "Tsai Orthodontics on Main Street in Vancouver treats children and teens, led by Dr. Andrew Tsai, a certified specialist in orthodontics. Families get a careful exam and a plain-language explanation of whether, and when, their child needs treatment.",
+          aZh: "位於溫哥華 Main Street 的 Tsai Orthodontics 專門為兒童與青少年做矯正，由認證的齒顎矯正專科醫師 Dr. Andrew Tsai 主持。家長會得到仔細的檢查，以及用白話說明孩子是否、以及何時需要治療。",
+        },
+        {
+          q: "What is Phase I (early) orthodontic treatment?",
+          qZh: "什麼是第一階段（Phase I）早期矯正？",
+          a: "Phase I is a focused, limited treatment for children who still have most of their baby teeth, usually between ages eight and eleven. At Tsai Orthodontics it is used only when a specific problem is better addressed early; most children only need treatment once their adult teeth are in.",
+          aZh: "Phase I 是針對仍有大部分乳牙的孩子（通常八到十一歲）所做的聚焦、有限的治療。在 Tsai Orthodontics，只有當某個特定問題「早處理比晚處理好」時才會採用；大多數孩子要等恆牙長齊後才需要矯正。",
+        },
+        {
+          q: "Can my child be seen in Mandarin or Cantonese?",
+          qZh: "孩子看診可以用國語或廣東話嗎？",
+          a: "Yes. Tsai Orthodontics provides consultations and ongoing care in English and Mandarin, and our staff speak Cantonese as well.",
+          aZh: "可以。Tsai Orthodontics 以英文與國語提供諮詢與後續照護，診所同仁也能以廣東話溝通。",
         },
       ],
       related: ["phase-i-treatment", "braces-and-fixed-appliances", "invisalign"],
-      metaTitle: "Children's Orthodontics — Tsai Orthodontics Vancouver",
+      metaTitle: "Kids' Orthodontist Vancouver | Tsai Orthodontics",
       metaDescription:
-        "Children's and teen orthodontics in Vancouver at Tsai Orthodontics on Main Street. Dr. Andrew Tsai times treatment to growth. English & Mandarin.",
+        "Kids' and teen orthodontist in Vancouver: free first evaluation around age 7, Phase I, braces and Invisalign on Main Street. English, Mandarin, Cantonese.",
     },
     {
       slug: "adults",

@@ -91,7 +91,7 @@ export const ZH_META: Record<string, ZhMeta> = {
   "/faq": {
     title: "常見問題｜溫哥華牙齒矯正專科 Tsai Orthodontics",
     description:
-      "溫哥華牙齒矯正常見問題：諮詢、Braces、Invisalign 隱形牙套、兒童矯正、MARPE、保險與保持器，由 Tsai Orthodontics 矯正專科為你解答。",
+      "溫哥華牙齒矯正常見問題：國語與廣東話服務、孩子幾歲看矯正、Braces、Invisalign 隱形牙套、MARPE、保險與保持器，由 Tsai Orthodontics 矯正專科解答。",
   },
   "/contact": {
     title: "聯絡我們｜溫哥華 Main Street 牙齒矯正專科 Tsai Orthodontics",
@@ -113,7 +113,7 @@ export const ZH_META: Record<string, ZhMeta> = {
 export const ZH_SERVICE_META: Record<string, ZhMeta> = {
   "children-and-teens": {
     title: "兒童與青少年牙齒矯正｜溫哥華矯正專科 Tsai Orthodontics",
-    description: "溫哥華 Main Street 的 Tsai Orthodontics，由矯正專科 Dr. Andrew Tsai 依孩子成長評估兒童與青少年牙齒矯正的時機。英文、國語看診，同仁也說廣東話。",
+    description: "溫哥華兒童與青少年牙齒矯正：約七歲免費初次評估、Phase I 早期矯正、Braces 與 Invisalign，由矯正專科 Dr. Andrew Tsai 在 Main Street 看診。英文、國語、廣東話。",
   },
   adults: {
     title: "成人牙齒矯正｜溫哥華矯正專科 Tsai Orthodontics",

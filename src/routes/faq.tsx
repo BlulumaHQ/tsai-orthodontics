@@ -8,11 +8,11 @@ import { localizeMeta, matchLang, ZH_META } from "@/lib/locale";
 export const Route = createFileRoute("/faq")({
   head: ({ match }) => ({
     meta: localizeMeta([
-      { title: "FAQ — Tsai Orthodontics" },
+      { title: "Orthodontist FAQ, Vancouver | Tsai Orthodontics" },
       {
         name: "description",
         content:
-          "Orthodontist FAQ, Vancouver: consultations, braces, Invisalign, kids' orthodontics, MARPE, insurance and retainers at Tsai Orthodontics on Main Street.",
+          "Orthodontist FAQ, Vancouver: Mandarin and Cantonese care, first visits for kids, braces, Invisalign, MARPE, insurance and retainers at Tsai Orthodontics.",
       },
       { property: "og:title", content: "Frequently Asked Questions" },
       {
