@@ -104,7 +104,7 @@ export function SiteFooter() {
             <a
               href="https://bluluma.com"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               className="text-white/60 hover:text-primary transition"
             >
               Bluluma
